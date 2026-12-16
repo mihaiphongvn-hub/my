@@ -262,7 +262,6 @@ def priority(block):
 
     groups = (
         'GROUP-TITLE="VTV"',
-        'GROUP-TITLE="VĨNH LONG"',
         'GROUP-TITLE="ĐỊA PHƯƠNG"',
         'GROUP-TITLE="HTV"',
         'GROUP-TITLE="VTVCAB"',
