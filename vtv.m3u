@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://vnepg.site/epg.xml.gz" m3uautoload=1
-#AUTO-UPDATED: 2026-12-22 08:18:19 GMT+7
+#AUTO-UPDATED: 2026-12-22 14:54:25 GMT+7
 #RESOLVER-MODE: ORIGINAL-VIETMITV
 #DIRECT-MODE: STABLE-ONLY
 
@@ -85,27 +85,12 @@ https://livezenatm.vtvprime.vn/live/data8/VTV6_HD/Live_DASHDRM/VTV6_HD.mpd
 https://freem3u.xyz/api/live/play.m3u8?vid=20
 
 #EXTINF:-1 tvg-id="QPVN HD" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/qpvn-hd.png", QPVN HD
-https://freem3u.xyz/api/live/play.m3u8?vid=19
-
-#EXTINF:-1 tvg-id="VietNam Today" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/vietnamtoday.png",VietNam Today
-https://ec04-pop5-hht.tv360.vn/bpk-token/ajzbit33sabe7yk4xtnag4quj4bhefcp/bpk-tv/448/output/448-audio_198800_eng=196800-video=5256400.m3u8
-
-#-----------------------HTV-------------------------------#
+https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8
 
 #EXTINF:-1 group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/cantho1.png",Cần Thơ 1
 https://live.canthotv.vn/live/tv/chunklist_w693005420.m3u8
 
 #-----------------------Kênh Vĩnh Long-------------------------------#
-#EXTINF:-1 tvg-id="THVL1" group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/thvl1hd.png",Vĩnh Long 1
-https://freem3u.xyz/api/live/play.m3u8?vid=25
-#EXTINF:-1 tvg-id="THVL2" group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/thvl2hd.png",Vĩnh Long 2
-https://freem3u.xyz/api/live/play.m3u8?vid=26
-#EXTINF:-1 tvg-id="THVL3" group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/thvl3hd.png",Vĩnh Long 3
-https://freem3u.xyz/api/live/play.m3u8?vid=219
-#EXTINF:-1 tvg-id="THVL4" group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/thvl4hd.png",Vĩnh Long 4
-https://freem3u.xyz/api/live/play.m3u8?vid=220
-#EXTINF:-1 tvg-id="THVL5" group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/thvl5hd.png",Vĩnh Long 5
-https://freem3u.xyz/api/live/play.m3u8?vid=91
 #EXTINF:-1 group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/cantho2.png",Cần Thơ 2
 https://live.canthotv.vn/cs2/live.stream/chunklist_w1497265452.m3u8
 #EXTINF:-1 group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/cantho3.png",Cần Thơ 3
@@ -123,17 +108,17 @@ http://118.107.85.4:1935/live/smil:DNTV1.smil/playlist.m3u8
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/8qlDA5N.png" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/dongnai2.png",Đồng Nai 2
 http://118.107.85.4:1935/live/smil:DNTV2.smil/playlist.m3u8
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/TqAz7ET.png",Đồng Tháp 1
-https://freem3u.xyz/api/live/play.m3u8?vid=54
+https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/PfETBEp.png" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/dongthap2.png",Đồng Tháp 2
 https://618b88f69e53b.streamlock.net/THDT2/thdttv2/playlist.m3u8
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/iaexSxL.png" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/lamdong1.png",Lâm Đồng 1
-https://freem3u.xyz/api/live/play.m3u8?vid=69
+http://luuchieu.truyenhinhso.vn/media/live/60142775E3B8083AB9D76E29/index.m3u8
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/iaexSxL.png" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/lamdong2.png",Lâm Đồng 2
-https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8
+http://luuchieu.truyenhinhso.vn/media/live/5609ACBAE41E5281B3F67282/index.m3u8
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/HFm3hbC.png",Tây Ninh
 https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/playlist.m3u8
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/EdXvjrH.png" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/danang1.png",Đà Nẵng 1
-https://freem3u.xyz/api/live/play.m3u8?vid=49
+http://live-hq.evgcdn.net/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/6SujuqZ.png" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/danang2.png",Đà Nẵng 2
 https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u8
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/jtyDVU5.png" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/daklak.png",Đắk Lắk
@@ -200,54 +185,10 @@ https://live.fptplay53.net/fnxsd1/tuyenquang_hls.smil/chunklist.m3u8
 #-----------------------Kênh SCTV-------------------------------#
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htv1.png" group-title="HTV",HTV1
 https://freem3u.xyz/api/live/play.m3u8?vid=190
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htv2hd.png" group-title="HTV",HTV2
-https://freem3u.xyz/api/live/play.m3u8?vid=191
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htv3.png" group-title="HTV",HTV3
-https://freem3u.xyz/api/live/play.m3u8?vid=192
 #EXTINF:-1 tvg-logo="https://dvtshophcm.com/iptv/logo/htv4.png" group-title="HTV",HTV4
 https://freem3u.xyz/api/live/play.m3u8?vid=9
 #EXTINF:-1 tvg-id="htv5" group-title="HTV" tvg-logo="https://dvtshophcm.com/iptv/logo/htv5_b_channel.png", HTV5 - B Channel
 https://freem3u.xyz/api/live/play.m3u8?vid=151
-#EXTINF:-1 tvg-id="HTV7" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htv7hd.png" group-title="HTV",HTV7
-https://freem3u.xyz/api/live/play.m3u8?vid=193
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?vid=193
-
-#EXTINF:-1 tvg-id="HTV9" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htv9hd.png" group-title="HTV",HTV9
-https://freem3u.xyz/api/live/play.m3u8?vid=194
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7b4db62fb5424a6eb2908842a8292775:e37c493320374e4aa42679bffb85c742
-https://livebytatm.vtvprime.vn/live/data8/HTV9/Live_DASHDRM/HTV9.mpd
-
-#EXTINF:-1 tvg-id="HTV The Thao" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htvthethaohd.png" group-title="HTV",HTV Thể Thao
-https://1011154949.vnns.net/CDN-FPT02/HTV-THETHAO-HD-1080p/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htvccanhachd.png" group-title="HTV",HTVC Ca Nhạc
-https://freem3u.xyz/api/live/play.m3u8?vid=13
-#EXTINF:-1 tvg-logo="https://dvtshophcm.com/iptv/logo/htvc_du_lich_va_cuoc_song.png" group-title="HTV",HTVC Du Lịch và Cuộc Sống
-https://freem3u.xyz/api/live/play.m3u8?vid=133
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htvcgiadinhhd.png" group-title="HTV",HTVC Gia Đình
-https://freem3u.xyz/api/live/play.m3u8?vid=11
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htvcphimhd.png" group-title="HTV",HTVC Phim
-https://freem3u.xyz/api/live/play.m3u8?vid=15
-#EXTINF:-1 tvg-logo="https://dvtshophcm.com/iptv/logo/htvc_phu_nu.png" group-title="HTV",HTVC Phụ Nữ
-https://freem3u.xyz/api/live/play.m3u8?vid=12
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htvcplushd.png" group-title="HTV",HTVC Plus
-https://freem3u.xyz/api/live/play.m3u8?vid=132
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htvcthuanviet.png" group-title="HTV",HTVC Thuần Việt
-https://freem3u.xyz/api/live/play.m3u8?vid=13
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?vid=25
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?vid=26
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?vid=219
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?vid=220
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?vid=91
 #EXTINF:-1 tvg-id="sctv2hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/sctv2hd.png", SCTV2 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; LINUX; Tizen 10.0) AppleWebKit/537.36 (KHTML, like Gecko) 130.0.6723.116/10.0 TV Safari/537.36
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8
