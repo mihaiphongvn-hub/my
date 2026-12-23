@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://vnepg.site/epg.xml.gz" m3uautoload=1
-#AUTO-UPDATED: 2026-12-23 08:41:14 GMT+7
+#AUTO-UPDATED: 2026-12-23 15:40:37 GMT+7
 #RESOLVER-MODE: ORIGINAL-VIETMITV
 #DIRECT-MODE: STABLE-ONLY
 
@@ -82,7 +82,7 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/master.m3u8
 https://livezenatm.vtvprime.vn/live/data8/VTV6_HD/Live_DASHDRM/VTV6_HD.mpd
 
 #EXTINF:-1 tvg-id="ANTV HD" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/antv-hd.png", ANTV HD
-https://freem3u.xyz/api/live/play.m3u8?vid=20
+https://live-diaphuong-aws.vtvdigital.vn/C4SXD9qchH2dLVddrOvgpQ/1798048800/aws-dp/antv/live/antv_720p/chunks.m3u8
 
 #EXTINF:-1 tvg-id="QPVN HD" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/qpvn-hd.png", QPVN HD
 https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8
@@ -184,11 +184,17 @@ https://live.fptplay53.net/fnxsd1/tuyenquang_hls.smil/chunklist.m3u8
 
 #-----------------------Kênh SCTV-------------------------------#
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htv1.png" group-title="HTV",HTV1
-https://freem3u.xyz/api/live/play.m3u8?vid=190
+https://pop18-ec3-ateme.tv360.vn/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjEifQ.eyJleHAiOiIxNzk4MDIyMzE5Iiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy80NDEvSExTX0NsZWFuX01ITF8ycy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjEzOGRmY2M0YTZjOWNlMGIiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJ1cmwiOiJodHRwczovLzE3Mi4yNC4xNjguMTY0Iiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiI3MSIsInNvdXJjZXMiOlsyMTIsNDY0LDQ2Nyw0NjldfQ.ujOaBq-MAHalIdGRBewBLFyMO6aC5rscSCtm69d5VXhLcqwfEIihQc4rUgm_S3DFvOo5HHytnCCVU0pZiCjhBQ/live/eds/441/HLS_Clean_MHL_2s/441-avc1_5100000=10007-mp4a_214800=20001.m3u8
+
 #EXTINF:-1 tvg-logo="https://dvtshophcm.com/iptv/logo/htv4.png" group-title="HTV",HTV4
-https://freem3u.xyz/api/live/play.m3u8?vid=9
+https://pop16-ec3-ateme.tv360.vn/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjEifQ.eyJleHAiOiIxNzk4MDE2NjY1Iiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy80NDM0NDMvSExTX0NsZWFuX01ITF80cy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjE1NDJjOTgyZmMyZjcwN2EiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJ1cmwiOiJodHRwczovLzE3Mi4yNC4xNjguMTY0Iiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiIxMzQiLCJzb3VyY2VzIjpbMjEyLDQ2NCw0NjcsNDY5XX0.KsTyjVFMYScMm5CZHN5va4iM7EpI8Ig01xgDh504tH-J_ho2x6AZHHk4aH337SP8PglpPZOjCtbPDfmfMkKKdA/live/eds/443443/HLS_Clean_MHL_4s/443443-avc1_5100000=10003-mp4a_214800=20000.m3u8
+
 #EXTINF:-1 tvg-id="htv5" group-title="HTV" tvg-logo="https://dvtshophcm.com/iptv/logo/htv5_b_channel.png", HTV5 - B Channel
-https://freem3u.xyz/api/live/play.m3u8?vid=151
+https://1011154949.vnns.net/CDN-FPT/HTV5-HD-ABR/HTV-ABR/HTV5-HD-1080p/chunks.m3u8
+
+#EXTINF:-1 tvg-id="HTV The Thao" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htvthethaohd.png" group-title="HTV",HTV Thể Thao
+https://livecdn-vthcm-bp.vieon.vn/e3916d5ebab6588499ae61e7accd0f72/1798084501000/livetv/group-05/d3d81ce359479433b1ccf8d14c1d6578/tracks-v1/index.fmp4.m3u8
+
 #EXTINF:-1 tvg-id="sctv2hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/sctv2hd.png", SCTV2 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; LINUX; Tizen 10.0) AppleWebKit/537.36 (KHTML, like Gecko) 130.0.6723.116/10.0 TV Safari/537.36
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8
