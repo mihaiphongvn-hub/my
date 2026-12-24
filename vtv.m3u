@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://vnepg.site/epg.xml.gz" m3uautoload=1
-#AUTO-UPDATED: 2026-12-24 08:47:47 GMT+7
+#AUTO-UPDATED: 2026-12-24 15:41:37 GMT+7
 #RESOLVER-MODE: ORIGINAL-VIETMITV
 #DIRECT-MODE: STABLE-ONLY
 
@@ -82,7 +82,7 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/master.m3u8
 https://livezenatm.vtvprime.vn/live/data8/VTV6_HD/Live_DASHDRM/VTV6_HD.mpd
 
 #EXTINF:-1 tvg-id="ANTV HD" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/antv-hd.png", ANTV HD
-https://live-diaphuong-aws.vtvdigital.vn/C4SXD9qchH2dLVddrOvgpQ/1798048800/aws-dp/antv/live/antv_720p/chunks.m3u8
+https://live-diaphuong-aws.vtvdigital.vn/OYND9usKKyhH-jDybKm1Nw/1798135200/aws-dp/antv/live/antv_720p/chunks.m3u8
 
 #EXTINF:-1 tvg-id="QPVN HD" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/qpvn-hd.png", QPVN HD
 https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8
