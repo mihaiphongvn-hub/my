@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://vnepg.site/epg.xml.gz" m3uautoload=1
-#AUTO-UPDATED: 2026-12-25 15:52:59 GMT+7
+#AUTO-UPDATED: 2026-12-25 23:27:44 GMT+7
 #RESOLVER-MODE: ORIGINAL-VIETMITV
 #DIRECT-MODE: STABLE-ONLY
 
@@ -82,7 +82,7 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/master.m3u8
 https://livezenatm.vtvprime.vn/live/data8/VTV6_HD/Live_DASHDRM/VTV6_HD.mpd
 
 #EXTINF:-1 tvg-id="ANTV HD" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/antv-hd.png", ANTV HD
-https://ec05-pop5-hht.tv360.vn/bpk-token/j22zqpl5tg6t33wjygqe7nmyhvhllgb5/bpk-tv/378/output/378-audio_208000_eng_iv_2=206000-video_iv_2=5256400.m3u8
+https://pop19-ec2-ateme.tv360.vn/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjEifQ.eyJleHAiOiIxNzk4MjE5Njc0Iiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy8zNzgzNzgvSExTX0NsZWFuX01ITF80cy8iLCJzZXNzaW9uX2Nkbl9pZCI6ImFhZTY3YzNiMjlkOGRkYzciLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJ1cmwiOiJodHRwczovLzE3Mi4yNC4xNjguMTY0Iiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiI3MyIsInNvdXJjZXMiOlsyMTIsNDY0LDQ2Nyw0NjldfQ.fjnbtOA6Z7zUGpdGBvkraIJ0YNI-tk9Snm97YrCipTPDLPrnImrmHHpoSBccTeCbYYLODQNFLGh5bRz9iH0uog/live/eds/378378/HLS_Clean_MHL_4s/378378-avc1_5099968=10003-mp4a_206000_eng=20000.m3u8
 
 #EXTINF:-1 tvg-id="QPVN HD" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/qpvn-hd.png", QPVN HD
 https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8
@@ -96,7 +96,7 @@ https://live.canthotv.vn/cs2/live.stream/chunklist_w1497265452.m3u8
 #EXTINF:-1 group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/cantho3.png",Cần Thơ 3
 https://live.canthotv.vn/cs3/tv/chunklist_w1003748170.m3u8
 #EXTINF:-1 group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/angiang1.png",An Giang 1
-https://freem3u.xyz/api/live/play.m3u8?vid=66
+https://vtvgolive-liveh34.vtvdigital.vn/kViR-XNe81TT0OyIzwNeiA/1798205566/hls/ANGIANGTV/03.m3u8
 #EXTINF:-1 group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/angiang2.png",An Giang 2
 https://freem3u.xyz/api/live/play.m3u8?vid=35
 #EXTINF:-1 group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/angiang3.png",An Giang 3
