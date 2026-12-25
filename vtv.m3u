@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://vnepg.site/epg.xml.gz" m3uautoload=1
-#AUTO-UPDATED: 2026-12-25 23:27:44 GMT+7
+#AUTO-UPDATED: 2026-12-26 04:31:09 GMT+7
 #RESOLVER-MODE: ORIGINAL-VIETMITV
 #DIRECT-MODE: STABLE-ONLY
 
@@ -108,9 +108,9 @@ http://118.107.85.4:1935/live/smil:DNTV1.smil/playlist.m3u8
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/8qlDA5N.png" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/dongnai2.png",Đồng Nai 2
 http://118.107.85.4:1935/live/smil:DNTV2.smil/playlist.m3u8
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/TqAz7ET.png",Đồng Tháp 1
-https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8
+https://liveh34.vtvprime.vn/hls/DONGTHAPTV/index.m3u8
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/PfETBEp.png" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/dongthap2.png",Đồng Tháp 2
-https://618b88f69e53b.streamlock.net/THDT2/thdttv2/playlist.m3u8
+https://liveh34.vtvprime.vn/hls/DONGTHAP2/03.m3u8
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/iaexSxL.png" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/lamdong1.png",Lâm Đồng 1
 http://luuchieu.truyenhinhso.vn/media/live/60142775E3B8083AB9D76E29/index.m3u8
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/iaexSxL.png" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/lamdong2.png",Lâm Đồng 2
