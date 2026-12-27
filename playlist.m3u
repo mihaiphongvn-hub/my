@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://vnepg.site/epg.xml.gz" m3uautoload=1
-#AUTO-UPDATED: 2026-12-27 17:03:06 GMT+7
+#AUTO-UPDATED: 2026-12-27 23:54:22 GMT+7
 #RESOLVER-MODE: ORIGINAL-VIETMITV
 #DIRECT-MODE: STABLE-ONLY
 
@@ -82,7 +82,7 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/master.m3u8
 https://livezenatm.vtvprime.vn/live/data8/VTV6_HD/Live_DASHDRM/VTV6_HD.mpd
 
 #EXTINF:-1 tvg-id="ANTV HD" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/antv-hd.png", ANTV HD
-https://live-diaphuong-aws.vtvdigital.vn/2IICmO72QvFKpCbpyFLHOg/1798308000/aws-dp/antv/live/antv_720p/chunks.m3u8
+https://dvtshophcm.com/iptv/tvplus/play.php?ch=antv&ext=.m3u8
 
 #EXTINF:-1 tvg-id="QPVN HD" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/qpvn-hd.png", QPVN HD
 https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8
@@ -111,7 +111,7 @@ https://live.canthotv.vn/cs2/live.stream/chunklist_w1497265452.m3u8
 #EXTINF:-1 group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/cantho3.png",Cần Thơ 3
 https://live.canthotv.vn/cs3/tv/chunklist_w1003748170.m3u8
 #EXTINF:-1 group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/angiang1.png",An Giang 1
-https://vtvgolive-liveh34.vtvdigital.vn/kViR-XNe81TT0OyIzwNeiA/1798205566/hls/ANGIANGTV/03.m3u8
+https://dvtshophcm.com/iptv/tvplus/play.php?ch=vtvgo_231&ext=.m3u8
 #EXTINF:-1 group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/angiang2.png",An Giang 2
 https://freem3u.xyz/api/live/play.m3u8?vid=35
 #EXTINF:-1 group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/angiang3.png",An Giang 3
@@ -137,7 +137,7 @@ https://liveh34.vtvprime.vn/hls/DONGTHAP2/03.m3u8
 https://vtvgolive-vtclc1.vtvdigital.vn/hls/LAMDONG1/tc-p720/index.m3u8?pull=c98c5e886a68d7c20059d53f478f0545ebf72708156fa54f169be713886d5d65
 
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/iaexSxL.png" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/lamdong2.png",Lâm Đồng 2
-http://luuchieu.truyenhinhso.vn/media/live/5609ACBAE41E5281B3F67282/index.m3u8
+https://liveh34.vtvprime.vn/hls/LAMDONG/03.m3u8
 
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/HFm3hbC.png",Tây Ninh
 https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/playlist.m3u8
