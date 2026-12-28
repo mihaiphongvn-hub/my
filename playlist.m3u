@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://vnepg.site/epg.xml.gz" m3uautoload=1
-#AUTO-UPDATED: 2026-12-28 04:22:30 GMT+7
+#AUTO-UPDATED: 2026-12-28 08:35:52 GMT+7
 #RESOLVER-MODE: ORIGINAL-VIETMITV
 #DIRECT-MODE: STABLE-ONLY
 
@@ -223,7 +223,7 @@ https://live.baoquangninh.vn/qtvlive/tv3live.m3u8
 https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/playlist.m3u8
 
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/UwTCbZ5.png" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/thanhhoa.png",Thanh Hóa
-https://live-diaphuong-aws.vtvdigital.vn/8WhzHXX6LX6BtEtpAJGJcQ/1798308000/aws-dp/thanhhoatv/live/thanhhoatv_720p/chunks.m3u8
+http://cdnet-cdn-02.onsports.vn/hls/THANHHOATV/03.m3u8
 
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/qPZeGPa.png" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/tuyenquang.png",Tuyên Quang
 https://live-diaphuong-aws.vtvdigital.vn/jvH_ao7HoZDWUKTzI6WWsA/1798308000/aws-dp/tuyenquangtv/live/tuyenquangtv_720p/chunks.m3u8
