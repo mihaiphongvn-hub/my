@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://vnepg.site/epg.xml.gz" m3uautoload=1
-#AUTO-UPDATED: 2027-01-01 00:49:16 GMT+7
+#AUTO-UPDATED: 2027-01-01 06:25:28 GMT+7
 #RESOLVER-MODE: ORIGINAL-VIETMITV
 #DIRECT-MODE: STABLE-ONLY
 
@@ -155,6 +155,9 @@ http://luuchieu.truyenhinhso.vn/media/live/1FCC257A30175B8AC7BC4B3F/index.m3u8
 
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/sPyR9t6.png" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/bacninh.png",Bắc Ninh
 https://live.mediatech.vn/live/285f5f227e988ab4445a2138091d3d62e8d/playlist.m3u8
+
+#EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/kETe9LN.png" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/caobang.png",Cao Bằng
+http://118.107.85.4:1935/live/smil:CRTV.smil/playlist.m3u8
 
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/hMDRDxN.png" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/dienbien.png",Điện Biên
 https://live-hq.evgcdn.net/live/2855dfeccb7f49a41a2b0441b3bfeda413c/chunklist.m3u8
