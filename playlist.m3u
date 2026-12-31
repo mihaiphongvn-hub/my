@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://vnepg.site/epg.xml.gz" m3uautoload=1
-#AUTO-UPDATED: 2026-12-31 16:47:52 GMT+7
+#AUTO-UPDATED: 2027-01-01 00:49:16 GMT+7
 #RESOLVER-MODE: ORIGINAL-VIETMITV
 #DIRECT-MODE: STABLE-ONLY
 
@@ -519,7 +519,7 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/hbo.smil/manifest.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
-https://livevlisctcdnw.seenow.vn/mean/BOXHIT/manifest.mpd
+http://antm.dynu.net:14285/rtp/232.84.1.10:8034
 
 #EXTINF:-1 tvg-id="Box Movies 1" group-title="Quốc tế" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/boxmovie1.png",Box Movie 1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
