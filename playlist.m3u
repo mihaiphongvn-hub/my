@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://vnepg.site/epg.xml.gz" m3uautoload=1
-#AUTO-UPDATED: 2027-01-02 22:44:23 GMT+7
+#AUTO-UPDATED: 2027-01-03 03:39:46 GMT+7
 #RESOLVER-MODE: ORIGINAL-VIETMITV
 #DIRECT-MODE: STABLE-ONLY
 
@@ -105,7 +105,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=219
 #EXTINF:-1 tvg-id="THVL4" group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/thvl4hd.png",Vĩnh Long 4
 https://dvtshophcm.com/iptv/logo/vinhlong4.mp4
 #EXTINF:-1 tvg-id="THVL5" group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/thvl5hd.png",Vĩnh Long 5
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=thvl5&ext=.m3u8
+https://freem3u.xyz/api/live/play.m3u8?vid=91
 #EXTINF:-1 group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/cantho2.png",Cần Thơ 2
 https://live.canthotv.vn/cs2/live.stream/chunklist_w1497265452.m3u8
 #EXTINF:-1 group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/cantho3.png",Cần Thơ 3
@@ -261,17 +261,17 @@ https://dvtshophcm.com/iptv/tvplus/play.php?ch=htv9&ext=.m3u8
 https://dvtshophcm.com/iptv/tvplus/play.php?ch=htv-the-thao&ext=.m3u8
 
 #EXTINF:-1 tvg-logo="https://dvtshophcm.com/iptv/logo/htvc_du_lich_va_cuoc_song.png" group-title="HTV",HTVC Du Lịch và Cuộc Sống
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=htvc-du-lich&ext=.m3u8
+https://livebytatm.vtvprime.vn/live/data8/HTVCDLCS/Live_DASHDRM/HTVCDLCS.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htvcgiadinhhd.png" group-title="HTV",HTVC Gia Đình
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=htvc-gia-dinh&ext=.m3u8
+https://livebytatm.vtvprime.vn/live/data8/HTVGIADINH/Live_DASHDRM/HTVGIADINH.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htvcphimhd.png" group-title="HTV",HTVC Phim
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=htvc-phim&ext=.m3u8
+https://freem3u.xyz/api/live/play.m3u8?vid=11
 #EXTINF:-1 tvg-logo="https://dvtshophcm.com/iptv/logo/htvc_phu_nu.png" group-title="HTV",HTVC Phụ Nữ
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=htvc-phu-nu&ext=.m3u8
+https://freem3u.xyz/api/live/play.m3u8?vid=12
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htvcplushd.png" group-title="HTV",HTVC Plus
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=htvc-plus&ext=.m3u8
+https://freem3u.xyz/api/live/play.m3u8?vid=132
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htvcthuanviet.png" group-title="HTV",HTVC Thuần Việt
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=htvc-thuan-viet&ext=.m3u8
+https://livebytsct.vtvprime.vn/mean/HTVC_THUAN_VIET_HD/manifest.mpd
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://dvtshophcm.com/iptv/tvplus/play.php?ch=thvl1&ext=.m3u8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
