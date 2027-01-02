@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://vnepg.site/epg.xml.gz" m3uautoload=1
-#AUTO-UPDATED: 2027-01-02 08:32:50 GMT+7
+#AUTO-UPDATED: 2027-01-02 15:23:55 GMT+7
 #RESOLVER-MODE: ORIGINAL-VIETMITV
 #DIRECT-MODE: STABLE-ONLY
 
@@ -83,6 +83,11 @@ https://livezenatm.vtvprime.vn/live/data8/VTV6_HD/Live_DASHDRM/VTV6_HD.mpd
 
 #EXTINF:-1 tvg-id="QPVN HD" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/qpvn-hd.png", QPVN HD
 https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8
+
+#EXTINF:-1 tvg-id="VietNam Today" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/vietnamtoday.png",VietNam Today
+https://ec04-pop1-hlc.tv360.vn/bpk-token/xjyzeopyt6xttdgaycnlw4mshg5hderz/bpk-tv/448/output/448-audio_198800_eng=196800-video=5256400.m3u8
+
+#-----------------------HTV-------------------------------#
 
 #EXTINF:-1 group-title="Địa Phương" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/cantho1.png",Cần Thơ 1
 https://live.canthotv.vn/live/tv/chunklist_w693005420.m3u8
@@ -219,7 +224,7 @@ https://1011154949.vnns.net/CDN-FPT/HTV4-SD-ABR/playlist.m3u8?XSignKey=eyJhbGciO
 https://1011154949.vnns.net/CDN-FPT/HTV5-HD-ABR/HTV-ABR/HTV5-HD-1080p/chunks.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htvccanhachd.png" group-title="HTV",HTVC Ca Nhạc
-https://freem3u.xyz/api/live/play.m3u8?vid=14
+https://freem3u.xyz/api/live/play.m3u8?vid=13
 #https://dvtshophcm.com/iptv/tvplus/play.php?ch=htvc-ca-nhac&ext=.m3u8
 #EXTINF:-1 tvg-id="sctv2hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/sctv2hd.png", SCTV2 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; LINUX; Tizen 10.0) AppleWebKit/537.36 (KHTML, like Gecko) 130.0.6723.116/10.0 TV Safari/537.36
