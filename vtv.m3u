@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://vnepg.site/epg.xml.gz" m3uautoload=1
-#AUTO-UPDATED: 2027-01-02 15:23:55 GMT+7
+#AUTO-UPDATED: 2027-01-02 22:44:23 GMT+7
 #RESOLVER-MODE: ORIGINAL-VIETMITV
 #DIRECT-MODE: STABLE-ONLY
 
@@ -223,9 +223,6 @@ https://1011154949.vnns.net/CDN-FPT/HTV4-SD-ABR/playlist.m3u8?XSignKey=eyJhbGciO
 #EXTINF:-1 tvg-id="htv5" group-title="HTV" tvg-logo="https://dvtshophcm.com/iptv/logo/htv5_b_channel.png", HTV5 - B Channel
 https://1011154949.vnns.net/CDN-FPT/HTV5-HD-ABR/HTV-ABR/HTV5-HD-1080p/chunks.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htvccanhachd.png" group-title="HTV",HTVC Ca Nhạc
-https://freem3u.xyz/api/live/play.m3u8?vid=13
-#https://dvtshophcm.com/iptv/tvplus/play.php?ch=htvc-ca-nhac&ext=.m3u8
 #EXTINF:-1 tvg-id="sctv2hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/sctv2hd.png", SCTV2 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; LINUX; Tizen 10.0) AppleWebKit/537.36 (KHTML, like Gecko) 130.0.6723.116/10.0 TV Safari/537.36
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8

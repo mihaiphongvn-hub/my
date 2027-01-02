@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://vnepg.site/epg.xml.gz" m3uautoload=1
-#AUTO-UPDATED: 2027-01-02 15:23:55 GMT+7
+#AUTO-UPDATED: 2027-01-02 22:44:23 GMT+7
 #RESOLVER-MODE: ORIGINAL-VIETMITV
 #DIRECT-MODE: STABLE-ONLY
 
@@ -260,9 +260,6 @@ https://dvtshophcm.com/iptv/tvplus/play.php?ch=htv9&ext=.m3u8
 #EXTINF:-1 tvg-id="HTV The Thao" tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htvthethaohd.png" group-title="HTV",HTV Thể Thao
 https://dvtshophcm.com/iptv/tvplus/play.php?ch=htv-the-thao&ext=.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htvccanhachd.png" group-title="HTV",HTVC Ca Nhạc
-https://freem3u.xyz/api/live/play.m3u8?vid=13
-#https://dvtshophcm.com/iptv/tvplus/play.php?ch=htvc-ca-nhac&ext=.m3u8
 #EXTINF:-1 tvg-logo="https://dvtshophcm.com/iptv/logo/htvc_du_lich_va_cuoc_song.png" group-title="HTV",HTVC Du Lịch và Cuộc Sống
 https://dvtshophcm.com/iptv/tvplus/play.php?ch=htvc-du-lich&ext=.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mihaiphongvn-hub/logos/master/htvcgiadinhhd.png" group-title="HTV",HTVC Gia Đình
